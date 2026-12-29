@@ -1,0 +1,113 @@
+{
+  "description": "AlertMitra AI Starter Registry — contains (1) real verified official Indian domains/helplines and (2) CLEARLY LABELED sample/test entries for verifying dataset matching works. Import real public datasets (CSV/JSON) via POST /api/dataset/import or the Dataset page.",
+  "records": [
+    {
+      "indicator_type": "phone",
+      "value": "1930",
+      "status": "official",
+      "category": "Official Helpline",
+      "report_count": 0,
+      "source": "verified_official_allowlist",
+      "notes": "Official National Cyber Crime Helpline (India, 24x7)."
+    },
+    {
+      "indicator_type": "domain",
+      "value": "cybercrime.gov.in",
+      "status": "official",
+      "category": "Official Government Portal",
+      "report_count": 0,
+      "source": "verified_official_allowlist",
+      "notes": "Official National Cyber Crime Reporting Portal, Govt. of India."
+    },
+    {
+      "indicator_type": "domain",
+      "value": "sancharsaathi.gov.in",
+      "status": "official",
+      "category": "Official Government Portal",
+      "report_count": 0,
+      "source": "verified_official_allowlist",
+      "notes": "Official DoT Sanchar Saathi / Chakshu / CEIR portal."
+    },
+    {
+      "indicator_type": "domain",
+      "value": "cms.rbi.org.in",
+      "status": "official",
+      "category": "Official Regulator Portal",
+      "report_count": 0,
+      "source": "verified_official_allowlist",
+      "notes": "Official RBI Complaint Management System (Ombudsman)."
+    },
+    {
+      "indicator_type": "domain",
+      "value": "npci.org.in",
+      "status": "official",
+      "category": "Official Payments Portal",
+      "report_count": 0,
+      "source": "verified_official_allowlist",
+      "notes": "Official National Payments Corporation of India portal."
+    },
+    {
+      "indicator_type": "domain",
+      "value": "sbi.co.in",
+      "status": "official",
+      "category": "Official Bank Domain",
+      "report_count": 0,
+      "source": "verified_official_allowlist",
+      "notes": "Official State Bank of India website domain."
+    },
+    {
+      "indicator_type": "domain",
+      "value": "hdfcbank.com",
+      "status": "official",
+      "category": "Official Bank Domain",
+      "report_count": 0,
+      "source": "verified_official_allowlist",
+      "notes": "Official HDFC Bank website domain."
+    },
+    {
+      "indicator_type": "domain",
+      "value": "icicibank.com",
+      "status": "official",
+      "category": "Official Bank Domain",
+      "report_count": 0,
+      "source": "verified_official_allowlist",
+      "notes": "Official ICICI Bank website domain."
+    },
+    {
+      "indicator_type": "phone",
+      "value": "+919000000001",
+      "status": "flagged",
+      "category": "Sample Test — Banking / OTP Scam",
+      "report_count": 1,
+      "source": "sample_test_dataset",
+      "notes": "SYNTHETIC TEST ENTRY ONLY (not a real citizen number). Use to verify AlertMitra dataset lookup triggers a match."
+    },
+    {
+      "indicator_type": "phone",
+      "value": "+919000000002",
+      "status": "flagged",
+      "category": "Sample Test — Electricity Disconnection Scam",
+      "report_count": 1,
+      "source": "sample_test_dataset",
+      "notes": "SYNTHETIC TEST ENTRY ONLY (not a real citizen number). Use to test dataset matching."
+    },
+    {
+      "indicator_type": "email",
+      "value": "sbi-kyc-alert@gmail.com",
+      "status": "flagged",
+      "category": "Sample Test — Fake KYC Impersonation",
+      "report_count": 1,
+      "source": "sample_test_dataset",
+      "notes": "SYNTHETIC TEST ENTRY ONLY. Demonstrates free-email bank impersonation matching in dataset."
+    },
+    {
+      "indicator_type": "domain",
+      "value": "sbi-kyc-update-test.example",
+      "status": "flagged",
+      "category": "Sample Test — Phishing Website",
+      "report_count": 1,
+      "source": "sample_test_dataset",
+      "notes": "SYNTHETIC TEST DOMAIN (.example RFC 2606). Demonstrates flagged domain detection."
+    }
+  ]
+}

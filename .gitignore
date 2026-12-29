@@ -1,0 +1,22 @@
+# Python virtual environment & cache
+.venv/
+__pycache__/
+*.py[cod]
+
+# Environment variables & secret API keys (NEVER commit!)
+.env
+backend/.env
+frontend/.env
+
+# Local SQLite database (non-sensitive dev data)
+*.db
+*.sqlite3
+
+# Node.js / Vite frontend
+frontend/node_modules/
+frontend/dist/
+
+# Editor / OS files
+.vscode/
+.DS_Store
+Thumbs.db

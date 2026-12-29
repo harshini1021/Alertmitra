@@ -1,0 +1,853 @@
+{
+  "official_links": {
+    "helpline_1930": {
+      "id": "helpline_1930",
+      "label": {
+        "te": "1930 — నేషనల్ సైబర్ క్రైమ్ హెల్ప్‌లైన్",
+        "en": "1930 — National Cyber Crime Helpline"
+      },
+      "desc": {
+        "te": "ఆర్థిక సైబర్ మోసం అనుమానం ఉన్నప్పుడు తక్షణమే కాల్ చేయండి (భారతదేశం).",
+        "en": "Call promptly for suspected financial cyber fraud in India (24x7)."
+      },
+      "url": "tel:1930",
+      "display": "1930",
+      "type": "phone"
+    },
+    "cybercrime_portal": {
+      "id": "cybercrime_portal",
+      "label": {
+        "te": "నేషనల్ సైబర్ క్రైమ్ రిపోర్టింగ్ పోర్టల్",
+        "en": "National Cyber Crime Reporting Portal"
+      },
+      "desc": {
+        "te": "ఆన్‌లైన్ ఆర్థిక మోసాలు మరియు సైబర్ నేరాలను అధికారికంగా నమోదు చేయండి.",
+        "en": "Official Government of India portal to report cybercrimes and online financial fraud."
+      },
+      "url": "https://cybercrime.gov.in/",
+      "display": "cybercrime.gov.in",
+      "type": "external"
+    },
+    "sanchar_saathi": {
+      "id": "sanchar_saathi",
+      "label": {
+        "te": "Sanchar Saathi (Chakshu) — నకిలీ కాల్స్/SMS రిపోర్ట్",
+        "en": "Sanchar Saathi (Chakshu) — Report Fraud Calls/SMS"
+      },
+      "desc": {
+        "te": "అనుమానాస్పద కాల్స్, SMS లేదా WhatsApp మోసపూరిత మెసేజ్‌లను టెలికాం శాఖకు నివేదించండి.",
+        "en": "Department of Telecommunications portal to report suspected fraud calls, SMS, or WhatsApp messages."
+      },
+      "url": "https://www.sancharsaathi.gov.in",
+      "display": "sancharsaathi.gov.in",
+      "type": "external"
+    },
+    "rbi_cms": {
+      "id": "rbi_cms",
+      "label": {
+        "te": "RBI Complaint Management System (CMS)",
+        "en": "RBI Complaint Management System (CMS)"
+      },
+      "desc": {
+        "te": "మీ బ్యాంక్ 30 రోజులలో సమస్యను పరిష్కరించకపోతే RBI Ombudsman లో ఫిర్యాదు చేయండి.",
+        "en": "Escalate unresolved bank or digital payment complaints if your provider does not resolve within 30 days."
+      },
+      "url": "https://cms.rbi.org.in",
+      "display": "cms.rbi.org.in",
+      "type": "external"
+    },
+    "npci_portal": {
+      "id": "npci_portal",
+      "label": {
+        "te": "NPCI అధికారిక UPI సహాయం & ఫిర్యాదులు",
+        "en": "NPCI Official Portal (UPI Dispute Help)"
+      },
+      "desc": {
+        "te": "UPI లావాదేవీ స్థితి మరియు వివాద పరిష్కార మార్గదర్శకత్వం కోసం NPCI అధికారిక వెబ్‌సైట్.",
+        "en": "Official NPCI portal for UPI transaction status and dispute redressal guidance."
+      },
+      "url": "https://www.npci.org.in",
+      "display": "npci.org.in",
+      "type": "external"
+    }
+  },
+  "scenarios": {
+    "bank_call": {
+      "id": "bank_call",
+      "urgency": "high",
+      "keywords": [
+        "call", "caller", "bank", "employee", "officer", "manager", "blocked", "freeze",
+        "otp", "pin", "password", "cvv", "atm card", "anydesk", "teamviewer", "quicksupport",
+        "ఫోన్", "కాల్", "బ్యాంక్", "అధికారి", "ఉద్యోగి", "బ్లాక్", "పాస్‌వర్డ్", "ఓటీపీ"
+      ],
+      "category": {
+        "te": "అనుమానాస్పద బ్యాంక్ కాల్ (OTP / ఇంపర్సనేషన్ ప్రమాదం)",
+        "en": "Suspicious Bank Call (Possible Impersonation / OTP Scam)"
+      },
+      "explanation": {
+        "te": "మీ వివరణ ప్రకారం, ఎవరైనా బ్యాంక్ ఉద్యోగి అని చెప్పుకుంటూ రహస్య వివరాలు లేదా తొందరపాటు చర్యలు అడుగుతున్నట్లుగా అనిపిస్తోంది. నిజమైన బ్యాంకులు ఫోన్ ద్వారా OTP, UPI PIN, పాస్‌వర్డ్ లేదా CVV ఎప్పుడూ అడగరు. సరైన ధృవీకరణ లేకుండా ఈ కాల్ నిజమైనదా కాదా అని నిర్ధారించలేము — కాల్ కట్ చేసి మీ బ్యాంక్ అధికారిక నంబర్‌కు మీరే కాల్ చేయడం సురక్షితం.",
+        "en": "Based on your input, someone claiming to be bank staff may be creating urgency or asking for confidential details. Genuine banks do not ask for OTPs, UPI PINs, passwords, or CVV on calls. Without verification we cannot definitively label the caller — hanging up and calling your bank's official number directly is the safest move."
+      },
+      "verified_info": {
+        "te": "ధృవీకరించిన భద్రతా సూచన: బ్యాంకులు, RBI లేదా పోలీసు అధికారులు ఫోన్ ద్వారా OTP, UPI PIN, పాస్‌వర్డ్ లేదా రిమోట్-యాక్సెస్ కోడ్‌లను ఎప్పుడూ అడగరు.",
+        "en": "Verified safety rule: Banks, RBI, and official agencies never request OTPs, UPI PINs, passwords, or remote-access codes over a phone call."
+      },
+      "warning_signs": {
+        "te": [
+          "\"ఖాతా ఇప్పుడే బ్లాక్ అవుతుంది\" అని భయపెట్టి తొందరపెట్టడం",
+          "OTP, UPI PIN, పాస్‌వర్డ్, CVV లేదా పూర్తి కార్డ్ నంబర్ అడగడం",
+          "తెలియని యాప్ (AnyDesk / TeamViewer) ఇన్‌స్టాల్ చేయమని చెప్పడం",
+          "వ్యక్తిగత మొబైల్ నంబర్ నుండి బ్యాంక్ అధికారి అని కాల్ రావడం"
+        ],
+        "en": [
+          "Creating panic or urgency ('your account will be blocked immediately')",
+          "Requesting OTP, UPI PIN, password, CVV, or full card number",
+          "Asking you to install a remote-access / screen-sharing app",
+          "Calling from an unfamiliar personal mobile number claiming to be bank staff"
+        ]
+      },
+      "clarification_questions": [
+        {
+          "id": "bc_shared_secret",
+          "question": {
+            "te": "మీరు పొరపాటున ఏదైనా OTP, PIN లేదా పాస్‌వర్డ్ షేర్ చేశారా? (విలువలు చెప్పవద్దు, అవును/కాదు మాత్రమే ఎంచుకోండి)",
+            "en": "Did you accidentally share an OTP, PIN, or password? (Choose Yes/No only — never enter the code.)"
+          },
+          "risk_if_yes": "high",
+          "followup_action": {
+            "id": "bc-urgent-secret",
+            "title": {
+              "te": "తక్షణం కార్డ్/నెట్‌బ్యాంకింగ్ బ్లాక్ చేసి PIN మార్చుకోండి",
+              "en": "Immediately freeze card/net banking and change PIN/password"
+            },
+            "desc": {
+              "te": "మీ అధికారిక బ్యాంక్ యాప్ ఓపెన్ చేసి కార్డ్ తాత్కాలికంగా బ్లాక్ చేయండి, వెంటనే పాస్‌వర్డ్ మార్చి బ్యాంక్ అధికారిక కస్టమర్ కేర్‌కు తెలియజేయండి.",
+              "en": "Open your official bank app immediately to freeze your card, change passwords/PINs, and alert official customer care."
+            }
+          }
+        },
+        {
+          "id": "bc_installed_app",
+          "question": {
+            "te": "ఆ కాలర్ చెప్పిన విధంగా ఏదైనా కొత్త యాప్ (AnyDesk / TeamViewer / APK) ఇన్‌స్టాల్ చేశారా?",
+            "en": "Did you install any app requested by the caller (e.g., AnyDesk, TeamViewer, or an APK)?"
+          },
+          "risk_if_yes": "high",
+          "followup_action": {
+            "id": "bc-urgent-app",
+            "title": {
+              "te": "వెంటనే మొబైల్ డేటా/Wi-Fi ఆఫ్ చేసి ఆ యాప్‌ను అన్‌ఇన్‌స్టాల్ చేయండి",
+              "en": "Turn off internet immediately and uninstall the remote-access app"
+            },
+            "desc": {
+              "te": "ఇంటర్నెట్ ఆపి ఆ యాప్‌ను తొలగించాక, మరొక సురక్షిత ఫోన్ ద్వారా మీ బ్యాంక్ అధికారిక నంబర్‌కు కాల్ చేసి తెలియజేయండి.",
+              "en": "Disconnect mobile data/Wi-Fi, uninstall the app, and call your bank's official number from another safe phone if possible."
+            }
+          }
+        },
+        {
+          "id": "bc_money_debited",
+          "question": {
+            "te": "ఈ కాల్ తర్వాత ఏదైనా అనుమతి లేని డబ్బు కటింగ్ SMS వచ్చిందా?",
+            "en": "Did you receive any SMS alert about an unauthorized money debit after the call?"
+          },
+          "risk_if_yes": "high",
+          "followup_action": {
+            "id": "bc-urgent-debit",
+            "title": {
+              "te": "వెంటనే 1930 కు కాల్ చేసి cybercrime.gov.in లో ఫిర్యాదు చేయండి",
+              "en": "Call 1930 right away and report at cybercrime.gov.in"
+            },
+            "desc": {
+              "te": "లావాదేవీ తేదీ, సమయం, మొత్తం మరియు UTR నంబర్ సిద్ధంగా ఉంచుకుని తక్షణమే అధికారిక ఫిర్యాదు చేయండి.",
+              "en": "Keep the transaction date, time, amount, and UTR ready when reporting promptly through official channels."
+            }
+          }
+        }
+      ],
+      "actions": [
+        {
+          "id": "bc-1",
+          "title": { "te": "వెంటనే కాల్ కట్ చేయండి", "en": "End the call immediately" },
+          "desc": {
+            "te": "కాలర్ ఎంత భయపెట్టినా సరే, కాల్‌లో ఉండి OTP లేదా PIN చెప్పవద్దు.",
+            "en": "Do not stay on the line or share OTP, PIN, or password regardless of urgency."
+          }
+        },
+        {
+          "id": "bc-2",
+          "title": { "te": "మీ బ్యాంక్ అధికారిక నంబర్‌కు మీరే కాల్ చేయండి", "en": "Verify via official bank channels only" },
+          "desc": {
+            "te": "ATM కార్డ్ వెనుక ఉన్న లేదా బ్యాంక్ అధికారిక యాప్/వెబ్‌సైట్‌లోని నంబర్‌ను మాత్రమే ఉపయోగించండి.",
+            "en": "Use only the official customer care number printed on your card or on your bank's official website."
+          }
+        },
+        {
+          "id": "bc-3",
+          "title": { "te": "Sanchar Saathi (Chakshu) లో అనుమానాస్పద కాల్‌ను రిపోర్ట్ చేయండి", "en": "Report the suspected fraud call on Chakshu" },
+          "desc": {
+            "te": "డబ్బు నష్టపోకపోయినా అనుమానాస్పద కాల్‌ను https://www.sancharsaathi.gov.in ద్వారా నివేదించవచ్చు.",
+            "en": "Even if no money was lost, you can report the suspected scam call at https://www.sancharsaathi.gov.in."
+          }
+        },
+        {
+          "id": "bc-4",
+          "title": { "te": "నంబర్‌ను బ్లాక్ చేసి కాల్ స్క్రీన్‌షాట్ దాచుకోండి", "en": "Block the number and keep a screenshot" },
+          "desc": {
+            "te": "ఫిర్యాదు చేసేటప్పుడు ఉపయోగపడేలా కాల్ నంబర్ మరియు సమయం సేవ్ చేసుకోండి.",
+            "en": "Save the caller number and call time for reporting, then block the caller."
+          }
+        }
+      ],
+      "official_link_ids": ["sanchar_saathi", "helpline_1930", "cybercrime_portal"]
+    },
+
+    "money_debited": {
+      "id": "money_debited",
+      "urgency": "high",
+      "keywords": [
+        "debited", "deducted", "cut", "withdrawn", "unauthorized", "stolen", "scammed money",
+        "transferred", "money gone", "upi fraud", "transaction", "rs", "rupees", "lakh",
+        "డబ్బు", "కట్", "అనుమతి", "రూపాయలు", "ఖాతా", "వెళ్ళిపోయింది", "ట్రాన్సాక్షన్"
+      ],
+      "category": {
+        "te": "అనుమతి లేని డబ్బు కటింగ్ (అత్యవసర ఆర్థిక సైబర్ భద్రతా పరిస్థితి)",
+        "en": "Unauthorized Money Debit (Potentially Urgent Financial Fraud)"
+      },
+      "explanation": {
+        "te": "మీ అనుమతి లేకుండా బ్యాంక్ ఖాతా లేదా UPI నుండి డబ్బు కట్ అవ్వడం అత్యవసరంగా స్పందించాల్సిన పరిస్థితి. తక్షణమే మీ బ్యాంక్/UPI యాప్ అధికారిక ఛానెళ్ల ద్వారా తెలియజేసి, 1930 మరియు cybercrime.gov.in లో ఫిర్యాదు చేయండి. గమనిక: కోల్పోయిన డబ్బు తిరిగి వస్తుందని ఎవరూ హామీ ఇవ్వలేరు.",
+        "en": "An unexpected bank or UPI debit without your permission is a potentially urgent situation. Notify your bank or payment provider through official channels and report promptly via 1930 and cybercrime.gov.in. Note: recovery of lost money can never be guaranteed."
+      },
+      "verified_info": {
+        "te": "అధికారిక ఫిర్యాదు మార్గాలు: నేషనల్ సైబర్ క్రైమ్ హెల్ప్‌లైన్ 1930 లేదా https://www.cybercrime.gov.in. మీ బ్యాంక్ 30 రోజులలో స్పందించకపోతే https://cms.rbi.org.in ఉపయోగించవచ్చు.",
+        "en": "Verified reporting channels: Call 1930 or file a report at https://www.cybercrime.gov.in. If your bank does not resolve the complaint within 30 days, escalate via https://cms.rbi.org.in."
+      },
+      "warning_signs": {
+        "te": [
+          "మీరు చేయని UPI / కార్డ్ / నెట్‌బ్యాంకింగ్ లావాదేవీ SMS రావడం",
+          "అనుమానాస్పద కాల్, లింక్ క్లిక్ లేదా QR కోడ్ స్కాన్ తర్వాత డబ్బు కట్ అవ్వడం",
+          "వరుసగా చిన్న లేదా పెద్ద మొత్తాలలో కటింగ్స్ రావడం"
+        ],
+        "en": [
+          "SMS alert for a UPI, card, or net-banking transfer you did not initiate",
+          "Debit occurring right after a suspicious call, link click, or QR code scan",
+          "Repeated small or large debits happening quickly"
+        ]
+      },
+      "clarification_questions": [
+        {
+          "id": "md_confirmed_app",
+          "question": {
+            "te": "SMS లింక్ నొక్కకుండా, నేరుగా మీ అధికారిక బ్యాంక్/UPI యాప్‌లో డబ్బు కట్ అయిందని నిర్ధారించారా?",
+            "en": "Did you check directly inside your official bank/UPI app to confirm the debit happened?"
+          },
+          "risk_if_yes": "high",
+          "followup_action": {
+            "id": "md-urgent-confirm",
+            "title": {
+              "te": "అధికారిక ఫిర్యాదు చేసి ట్రాన్సాక్షన్/టికెట్ నంబర్ సేవ్ చేసుకోండి",
+              "en": "Submit official bank dispute & 1930 complaint with UTR ready"
+            },
+            "desc": {
+              "te": "బ్యాంక్ యాప్ నుండి UTR/రిఫరెన్స్ నంబర్ తీసుకుని వెంటనే 1930 కు కాల్ చేయండి.",
+              "en": "Note the UTR/reference number from your official app and promptly report to your bank and 1930."
+            }
+          }
+        },
+        {
+          "id": "md_via_upi",
+          "question": {
+            "te": "ఈ లావాదేవీ UPI యాప్ (PhonePe, GPay, Paytm, BHIM) ద్వారా జరిగిందా?",
+            "en": "Did this transaction happen through a UPI app (PhonePe, GPay, Paytm, BHIM)?"
+          },
+          "risk_if_yes": "high",
+          "followup_action": {
+            "id": "md-urgent-upi",
+            "title": {
+              "te": "UPI యాప్‌లో 'Report Issue' చేసి NPCI మార్గదర్శకాలను చూడండి",
+              "en": "Use 'Report Issue' inside your UPI app & check NPCI portal"
+            },
+            "desc": {
+              "te": "ఆ లావాదేవీపై నేరుగా నొక్కి అధికారికంగా వివాదాస్పదంగా నమోదు చేయండి. సహాయం కోసం npci.org.in ఉపయోగించండి.",
+              "en": "Open the exact transaction inside your UPI app to raise a dispute and consult https://www.npci.org.in."
+            }
+          }
+        },
+        {
+          "id": "md_shared_or_clicked",
+          "question": {
+            "te": "కటింగ్ ముందు ఏదైనా అనుమానాస్పద కాల్, లింక్ లేదా QR కోడ్ స్కాన్ జరిగిందా?",
+            "en": "Did a suspicious call, link click, or QR scan happen just before the debit?"
+          },
+          "risk_if_yes": "high",
+          "followup_action": {
+            "id": "md-urgent-compromise",
+            "title": {
+              "te": "ఆ నంబర్/లింక్ స్క్రీన్‌షాట్ తీసుకుని వెంటనే పాస్‌వర్డ్ & UPI PIN మార్చండి",
+              "en": "Save screenshots of the call/link and reset passwords & UPI PIN"
+            },
+            "desc": {
+              "te": "సైబర్ క్రైమ్ ఫిర్యాదులో ఆధారాల కోసం స్క్రీన్‌షాట్లు ఉంచి, మీ అధికారిక యాప్‌ల PINలను మార్చుకోండి.",
+              "en": "Keep screenshots as evidence for your cybercrime report and immediately change PINs/passwords."
+            }
+          }
+        }
+      ],
+      "actions": [
+        {
+          "id": "md-1",
+          "title": { "te": "మరింత నష్టం జరగకుండా కార్డ్ / ఖాతాను బ్లాక్ చేయండి", "en": "Freeze affected card/channel immediately" },
+          "desc": {
+            "te": "మీ అధికారిక బ్యాంక్ యాప్ ద్వారా కార్డ్/నెట్‌బ్యాంకింగ్ తాత్కాలికంగా బ్లాక్ చేసి PIN మార్చండి.",
+            "en": "Temporarily freeze your card or banking channel inside your official app and update your PIN."
+          }
+        },
+        {
+          "id": "md-2",
+          "title": { "te": "మీ బ్యాంక్ / పేమెంట్ ప్రొవైడర్‌కు అధికారికంగా తెలియజేయండి", "en": "Report to your bank / payment provider officially" },
+          "desc": {
+            "te": "కార్డ్ వెనుక ఉన్న అధికారిక నంబర్ లేదా ఇన్-యాప్ సపోర్ట్ ద్వారా మాత్రమే ఫిర్యాదు చేసి టికెట్ నంబర్ తీసుకోండి.",
+            "en": "Use only your card's back-side official number or in-app dispute support and save the complaint ID."
+          }
+        },
+        {
+          "id": "md-3",
+          "title": { "te": "1930 కు కాల్ చేయండి & cybercrime.gov.in లో ఫిర్యాదు చేయండి", "en": "Call 1930 & file at cybercrime.gov.in" },
+          "desc": {
+            "te": "లావాదేవీ తేదీ, సమయం, మొత్తం మరియు UTR నంబర్ సిద్ధంగా ఉంచుకుని తక్షణమే ఫిర్యాదు చేయండి.",
+            "en": "Have date, time, amount, and UTR ready when submitting your complaint."
+          }
+        },
+        {
+          "id": "md-4",
+          "title": { "te": "నకిలీ 'డబ్బు రికవరీ' ఏజెంట్లను నమ్మకండి", "en": "Beware of fake 'recovery' scammers" },
+          "desc": {
+            "te": "డబ్బు వాపసు ఇప్పిస్తామని ఫీజు అడిగేవారికి ఎప్పుడూ డబ్బు చెల్లించకండి.",
+            "en": "Never pay fees to anyone promising guaranteed recovery of lost funds."
+          }
+        }
+      ],
+      "official_link_ids": ["helpline_1930", "cybercrime_portal", "npci_portal", "rbi_cms"]
+    },
+
+    "suspicious_message": {
+      "id": "suspicious_message",
+      "urgency": "medium",
+      "keywords": [
+        "kyc", "link", "sms", "message", "whatsapp", "electricity", "current", "power bill",
+        "prize", "lottery", "winner", "gift", "cashback", "reward", "apk", "click",
+        "మెసేజ్", "లింక్", "కరెంట్", "విద్యుత్", "బహుమతి", "లాటరీ", "ఆఫర్"
+      ],
+      "category": {
+        "te": "అనుమానాస్పద మెసేజ్ లేదా లింక్ (ఫిషింగ్ ప్రమాదం)",
+        "en": "Suspicious Message or Link (Possible Phishing)"
+      },
+      "explanation": {
+        "te": "నకిలీ KYC అప్‌డేట్, కరెంట్ కట్ హెచ్చరిక లేదా బహుమతి మెసేజ్‌లు చాలాసార్లు మోసపూరిత లింక్‌లను కలిగి ఉంటాయి. సరైన ధృవీకరణ లేకుండా ఏ మెసేజ్‌ను పూర్తిగా నిజం లేదా మోసం అని చెప్పలేము, కాబట్టి లింక్ క్లిక్ చేయకుండా అధికారిక యాప్‌లోనే నేరుగా చెక్ చేయండి.",
+        "en": "Fake KYC updates, electricity disconnection warnings, or surprise prize messages frequently contain phishing links. Without verification we cannot definitively label the message, so avoid tapping the link and verify directly in the official app."
+      },
+      "verified_info": {
+        "te": "అధికారిక సూచన: KYC లేదా విద్యుత్ బిల్లు వివరాలను SMS/WhatsApp లింక్‌ల ద్వారా కాకుండా మీ అధికారిక యాప్ లేదా వెబ్‌సైట్‌లోనే తనిఖీ చేయండి.",
+        "en": "Verified safety rule: Check KYC alerts, utility bills, and prizes directly in the official provider app or website — never through SMS or WhatsApp links."
+      },
+      "warning_signs": {
+        "te": [
+          "\"ఈరోజే కరెంట్ కట్ అవుతుంది\" లేదా \"ఖాతా ఆగిపోతుంది\" అనే భయపెట్టే భాష",
+          "తెలియని షార్ట్ లింక్‌లు లేదా వింతగా ఉండే వెబ్‌సైట్ చిరునామాలు",
+          "అక్షర దోషాలు మరియు వ్యక్తిగత మొబైల్ నంబర్ల నుండి వచ్చే అధికారిక హెచ్చరికలు"
+        ],
+        "en": [
+          "Threats like 'electricity will be disconnected tonight' or 'account blocked today'",
+          "Shortened or unfamiliar URLs that do not match the official organization",
+          "Spelling errors or alerts sent from personal mobile numbers"
+        ]
+      },
+      "clarification_questions": [
+        {
+          "id": "sm_clicked_link",
+          "question": {
+            "te": "మీరు ఆ మెసేజ్‌లోని లింక్‌ను ఇప్పటికే క్లిక్ చేశారా?",
+            "en": "Have you already clicked the link inside the message?"
+          },
+          "risk_if_yes": "high",
+          "followup_action": {
+            "id": "sm-urgent-clicked",
+            "title": {
+              "te": "వెంటనే ఆ వెబ్‌పేజ్‌ను మూసివేసి, APK ఏదైనా డౌన్‌లోడ్ అయిందో చూడండి",
+              "en": "Close the page immediately and check for unknown downloaded files/APKs"
+            },
+            "desc": {
+              "te": "తెలియని ఫైల్/యాప్ ఇన్‌స్టాల్ అయి ఉంటే ఇంటర్నెట్ ఆఫ్ చేసి వెంటనే అన్‌ఇన్‌స్టాల్ చేయండి.",
+              "en": "If any unfamiliar file or app was installed, turn off internet and remove it immediately."
+            }
+          }
+        },
+        {
+          "id": "sm_entered_details",
+          "question": {
+            "te": "ఆ లింక్ పేజీలో ఏదైనా బ్యాంక్/కార్డ్ వివరాలు, OTP లేదా పాస్‌వర్డ్ ఎంటర్ చేశారా?",
+            "en": "Did you enter any banking details, OTP, or passwords on that page?"
+          },
+          "risk_if_yes": "high",
+          "followup_action": {
+            "id": "sm-urgent-entered",
+            "title": {
+              "te": "తక్షణమే పాస్‌వర్డ్‌లు మార్చి బ్యాంక్‌కు అధికారికంగా తెలియజేయండి",
+              "en": "Reset passwords immediately and alert your bank officially"
+            },
+            "desc": {
+              "te": "అవసరమైతే కార్డ్/నెట్‌బ్యాంకింగ్ తాత్కాలికంగా బ్లాక్ చేసి, డబ్బు కట్ అయి ఉంటే 1930 కు కాల్ చేయండి.",
+              "en": "Temporarily freeze affected cards via your official app; if any debit happened, call 1930 immediately."
+            }
+          }
+        }
+      ],
+      "actions": [
+        {
+          "id": "sm-1",
+          "title": { "te": "లింక్ క్లిక్ చేయకండి & రిప్లై ఇవ్వకండి", "en": "Do not click the link or reply" },
+          "desc": {
+            "te": "ఆ మెసేజ్‌లోని నంబర్‌కు కాల్ చేయడం లేదా ఫైల్ డౌన్‌లోడ్ చేయడం మానుకోండి.",
+            "en": "Avoid calling numbers inside the message or downloading attachments/APKs."
+          }
+        },
+        {
+          "id": "sm-2",
+          "title": { "te": "అధికారిక యాప్‌లో నేరుగా నిర్ధారించుకోండి", "en": "Verify directly in the official app" },
+          "desc": {
+            "te": "మీ విద్యుత్ బోర్డు లేదా బ్యాంక్ అధికారిక యాప్‌ను తెరిచి అసలు స్థితి చూడండి.",
+            "en": "Open the official electricity board or bank app manually to check real status."
+          }
+        },
+        {
+          "id": "sm-3",
+          "title": { "te": "Sanchar Saathi (Chakshu) లో స్పామ్/ఫ్రాడ్ మెసేజ్ రిపోర్ట్ చేయండి", "en": "Report the suspected SMS/WhatsApp on Chakshu" },
+          "desc": {
+            "te": "స్క్రీన్‌షాట్ తీసుకుని https://www.sancharsaathi.gov.in లో నివేదించండి.",
+            "en": "Keep a screenshot and report the suspected fraud message at https://www.sancharsaathi.gov.in."
+          }
+        }
+      ],
+      "official_link_ids": ["sanchar_saathi", "cybercrime_portal", "helpline_1930"]
+    },
+
+    "job_investment_scam": {
+      "id": "job_investment_scam",
+      "urgency": "medium",
+      "keywords": [
+        "job", "part time", "telegram", "task", "rating", "review", "investment", "trading",
+        "crypto", "double money", "guaranteed return", "work from home", "registration fee",
+        "ఉద్యోగం", "పెట్టుబడి", "ట్రేడింగ్", "టెలిగ్రామ్", "క్రిప్టో", "డబుల్", "పార్ట్ టైమ్"
+      ],
+      "category": {
+        "te": "నకిలీ ఉద్యోగం లేదా పెట్టుబడి మోసం ప్రమాదం (Task / Investment Scam)",
+        "en": "Possible Job, Task, or Investment Scam"
+      },
+      "explanation": {
+        "te": "తక్కువ పనితో ఎక్కువ ఆదాయం, టెలిగ్రామ్ టాస్క్‌లు, లేదా 'హామీ ఇచ్చిన లాభాలు' అంటూ ముందుగా ఫీజు/డిపాజిట్ అడిగే ఆఫర్లు చాలాసార్లు మోసపూరితమైనవి. ధృవీకరణ లేకుండా నిర్ధారించలేము, కానీ ముందుగా డబ్బు పంపకపోవడం సురక్షితం.",
+        "en": "Offers promising easy daily income, Telegram rating tasks, or 'guaranteed high returns' that ask for upfront deposits or fees are strong scam warning signs. Always verify independently and avoid sending money."
+      },
+      "verified_info": {
+        "te": "అధికారిక భద్రతా సూచన: నిజమైన కంపెనీలు ఉద్యోగం లేదా టాస్క్ పేరుతో ముందుగా డిపాజిట్ అడగవు. ఆర్థిక నష్టం జరిగితే 1930 లేదా https://www.cybercrime.gov.in లో ఫిర్యాదు చేయండి.",
+        "en": "Verified safety rule: Genuine employers do not demand upfront deposits or task fees. If you already transferred money, report via 1930 or https://www.cybercrime.gov.in."
+      },
+      "warning_signs": {
+        "te": [
+          "Telegram/WhatsApp లో వీడియోలు లైక్ చేస్తే రోజూ వేల రూపాయలు వస్తాయని చెప్పడం",
+          "డబ్బు విత్‌డ్రా చేయాలంటే మళ్ళీ 'టాక్స్/ఫీజు' కట్టాలని చెప్పడం",
+          "SEBI/కంపెనీ వివరాలు లేకుండా ఖచ్చితమైన లాభాల హామీ ఇవ్వడం"
+        ],
+        "en": [
+          "Promises of high daily pay for simple Telegram/WhatsApp tasks",
+          "Asking for extra 'tax', 'unlock', or 'release' fees before withdrawal",
+          "Guaranteed return claims without verifiable regulated registration"
+        ]
+      },
+      "clarification_questions": [
+        {
+          "id": "ji_paid_money",
+          "question": {
+            "te": "మీరు ఇప్పటికే వారికి ఏదైనా డబ్బు లేదా డిపాజిట్ పంపారా?",
+            "en": "Have you already transferred any money or deposit to them?"
+          },
+          "risk_if_yes": "high",
+          "followup_action": {
+            "id": "ji-urgent-paid",
+            "title": {
+              "te": "మరింత డబ్బు పంపడం ఆపి, వెంటనే 1930 / cybercrime.gov.in లో ఫిర్యాదు చేయండి",
+              "en": "Stop sending any more money & report via 1930 / cybercrime.gov.in"
+            },
+            "desc": {
+              "te": "చాట్ స్క్రీన్‌షాట్లు మరియు UTR నంబర్లు దాచుకుని తక్షణమే ఫిర్యాదు చేయండి.",
+              "en": "Save chat screenshots and UTR numbers and report immediately. Never pay extra fees to 'unlock' funds."
+            }
+          }
+        },
+        {
+          "id": "ji_shared_docs",
+          "question": {
+            "te": "మీరు PAN/ఆధార్ లేదా బ్యాంక్ అకౌంట్ వివరాలు పంచుకున్నారా?",
+            "en": "Did you share identity documents (e.g., PAN/Aadhaar) or bank account details?"
+          },
+          "risk_if_yes": "high",
+          "followup_action": {
+            "id": "ji-urgent-docs",
+            "title": {
+              "te": "మీ ఖాతా లావాదేవీలను గమనిస్తూ బ్యాంక్‌కు అప్రమత్తంగా తెలియజేయండి",
+              "en": "Monitor bank activity closely and inform your bank officially"
+            },
+            "desc": {
+              "te": "తెలియని ఖాతాకు మీ డబ్బు లేదా మూడవ పక్షం నిధులు వస్తే అంగీకరించవద్దు.",
+              "en": "Alert your bank if you suspect misuse and never allow unknown funds to pass through your account."
+            }
+          }
+        }
+      ],
+      "actions": [
+        {
+          "id": "ji-1",
+          "title": { "te": "కొత్తగా ఎలాంటి చెల్లింపులు చేయవద్దు", "en": "Do not send any further payments" },
+          "desc": {
+            "te": "పాత డబ్బు తిరిగి వస్తుందని నమ్మించి అడిగే 'ట్యాక్స్/ఫీజు' మోసాలలో పడకండి.",
+            "en": "Never pay extra fees promised to 'unlock' previous deposits."
+          }
+        },
+        {
+          "id": "ji-2",
+          "title": { "te": "చాట్, పేమెంట్ మరియు ప్రొఫైల్ స్క్రీన్‌షాట్లు సేవ్ చేయండి", "en": "Preserve screenshots & payment proofs" },
+          "desc": {
+            "te": "Telegram/WhatsApp చాట్‌లు, నంబర్లు మరియు UTR నంబర్లను డిలీట్ చేయకుండా ఉంచండి.",
+            "en": "Keep group links, phone numbers, chat logs, and transaction references."
+          }
+        },
+        {
+          "id": "ji-3",
+          "title": { "te": "అవసరమైతే cybercrime.gov.in లో ఫిర్యాదు చేయండి", "en": "Report officially at cybercrime.gov.in" },
+          "desc": {
+            "te": "ఆర్థిక నష్టం జరిగితే 1930 లేదా https://www.cybercrime.gov.in ఉపయోగించండి.",
+            "en": "For financial loss, call 1930 or file a report at https://www.cybercrime.gov.in."
+          }
+        }
+      ],
+      "official_link_ids": ["cybercrime_portal", "helpline_1930", "sanchar_saathi"]
+    },
+
+    "digital_arrest_impersonation": {
+      "id": "digital_arrest_impersonation",
+      "urgency": "high",
+      "keywords": [
+        "police", "cbi", "ed", "customs", "parcel", "courier", "fedex", "drugs", "arrest",
+        "digital arrest", "video call", "warrant", "court", "money laundering",
+        "పోలీస్", "పార్సిల్", "కొరియర్", "అరెస్ట్", "వీడియో కాల్", "వారెంట్", "కోర్టు"
+      ],
+      "category": {
+        "te": "నకిలీ పోలీస్ / కొరియర్ / డిజిటల్ అరెస్ట్ కాల్ ప్రమాదం",
+        "en": "Possible Impersonation / 'Digital Arrest' or Courier Scam"
+      },
+      "explanation": {
+        "te": "పోలీస్, CBI, కస్టమ్స్ లేదా కొరియర్ అధికారులమని వీడియో కాల్ ద్వారా భయపెట్టి 'డిజిటల్ అరెస్ట్' అని చెప్పడం లేదా 'వెరిఫికేషన్' కోసం డబ్బు పంపమనడం పెద్ద మోస సంకేతం. చట్టబద్ధమైన ఏజెన్సీలు వీడియో కాల్ ద్వారా అరెస్ట్ చేయవు లేదా డబ్బు డిమాండ్ చేయవు.",
+        "en": "Callers claiming to be Police, CBI, Customs, or courier officials threatening 'digital arrest' over video call or demanding money for 'verification' are major scam warning signs. Genuine agencies do not conduct arrests or demand transfers over video calls."
+      },
+      "verified_info": {
+        "te": "అధికారిక సూచన: భయపడకుండా కాల్ కట్ చేయండి. కుటుంబ సభ్యులతో మాట్లాడండి మరియు అనుమానాస్పద కాల్‌ను https://www.sancharsaathi.gov.in లేదా https://www.cybercrime.gov.in లో నివేదించండి.",
+        "en": "Verified safety rule: Disconnect the call, speak with a trusted family member, and report suspected impersonation via https://www.sancharsaathi.gov.in or https://www.cybercrime.gov.in."
+      },
+      "warning_signs": {
+        "te": [
+          "మీ పేరుతో అక్రమ పార్సిల్ పట్టుబడిందని భయపెట్టడం",
+          "\"ఎవరికీ చెప్పకుండా వీడియో కాల్‌లోనే ఉండండి\" అని ఆదేశించడం",
+          "కేసు నుండి బయటపడటానికి 'సెక్యూరిటీ డిపాజిట్' పంపమని అడగడం"
+        ],
+        "en": [
+          "Claims that an illegal parcel was found in your name",
+          "Ordering you to stay isolated on a video call and not tell family",
+          "Demanding money transfer to 'verify' or clear your name"
+        ]
+      },
+      "clarification_questions": [
+        {
+          "id": "da_sent_money",
+          "question": {
+            "te": "మీరు భయంతో ఏదైనా డబ్బు ట్రాన్స్‌ఫర్ చేశారా?",
+            "en": "Did you transfer any money because of the call?"
+          },
+          "risk_if_yes": "high",
+          "followup_action": {
+            "id": "da-urgent-money",
+            "title": {
+              "te": "వెంటనే 1930 కు కాల్ చేసి మీ బ్యాంక్‌కు తెలియజేయండి",
+              "en": "Call 1930 immediately and inform your bank officially"
+            },
+            "desc": {
+              "te": "లావాదేవీ వివరాలతో తక్షణమే cybercrime.gov.in లో ఫిర్యాదు నమోదు చేయండి.",
+              "en": "File a complaint promptly at https://www.cybercrime.gov.in with transaction details."
+            }
+          }
+        },
+        {
+          "id": "da_still_contacting",
+          "question": {
+            "te": "ఆ వ్యక్తులు ఇంకా మీకు కాల్ లేదా మెసేజ్ చేస్తున్నారా?",
+            "en": "Are those callers still trying to contact you?"
+          },
+          "risk_if_yes": "high",
+          "followup_action": {
+            "id": "da-urgent-block",
+            "title": {
+              "te": "కాల్ కట్ చేసి బ్లాక్ చేయండి, కుటుంబ సభ్యులతో లేదా స్థానిక పోలీసులతో మాట్లాడండి",
+              "en": "Block the caller and inform a trusted family member or local police"
+            },
+            "desc": {
+              "te": "ఒంటరిగా భయపడకండి; ఆ నంబర్‌ను Sanchar Saathi లో రిపోర్ట్ చేయండి.",
+              "en": "Do not stay isolated on video calls. Report the number on Sanchar Saathi (Chakshu)."
+            }
+          }
+        }
+      ],
+      "actions": [
+        {
+          "id": "da-1",
+          "title": { "te": "వెంటనే కాల్ కట్ చేసి కుటుంబ సభ్యులకు చెప్పండి", "en": "Hang up and talk to a trusted person" },
+          "desc": {
+            "te": "వీడియో కాల్‌లో ఉండమని ఎవరు చెప్పినా పాటించాల్సిన అవసరం లేదు.",
+            "en": "You are never required to stay on a video call with unknown callers."
+          }
+        },
+        {
+          "id": "da-2",
+          "title": { "te": "ఎవరికీ 'వెరిఫికేషన్' పేరుతో డబ్బు పంపవద్దు", "en": "Do not transfer any 'verification' money" },
+          "desc": {
+            "te": "అధికారిక విచారణలకు వ్యక్తిగత/తెలియని ఖాతాల్లోకి డబ్బు పంపమని ఎవరూ అడగరు.",
+            "en": "Legitimate authorities never ask citizens to send money to prove innocence."
+          }
+        },
+        {
+          "id": "da-3",
+          "title": { "te": "1930, cybercrime.gov.in & Sanchar Saathi లో నివేదించండి", "en": "Report via 1930, cybercrime.gov.in & Chakshu" },
+          "desc": {
+            "te": "స్క్రీన్‌షాట్లు మరియు కాల్ నంబర్ సిద్ధంగా ఉంచుకుని అధికారిక పోర్టల్స్‌లో ఫిర్యాదు చేయండి.",
+            "en": "Keep screenshots and caller numbers ready when reporting officially."
+          }
+        }
+      ],
+      "official_link_ids": ["helpline_1930", "cybercrime_portal", "sanchar_saathi"]
+    },
+
+    "account_takeover": {
+      "id": "account_takeover",
+      "urgency": "high",
+      "keywords": [
+        "hacked", "account stolen", "instagram", "facebook", "gmail", "email", "whatsapp hacked",
+        "sim swap", "lost phone", "stolen phone", "asking friends money",
+        "హ్యాక్", "ఇన్‌స్టాగ్రామ్", "వాట్సాప్", "జిమెయిల్", "ఫోన్ పోయింది", "దొంగిలించబడింది"
+      ],
+      "category": {
+        "te": "ఖాతా హ్యాక్ లేదా ఫోన్/SIM భద్రతా ప్రమాదం",
+        "en": "Suspected Account Hack / Lost Device or SIM Risk"
+      },
+      "explanation": {
+        "te": "మీ సోషల్ మీడియా, WhatsApp, ఇమెయిల్ లేదా ఫోన్ ఇతరుల నియంత్రణలోకి వెళ్ళినట్టు అనిపిస్తే త్వరగా స్పందించి ఖాతాను తిరిగి భద్రపరచడం మరియు మీ స్నేహితులను అప్రమత్తం చేయడం చాలా ముఖ్యం.",
+        "en": "If your WhatsApp, social media, email, or phone may be compromised, act quickly to lock down your accounts, enable two-step verification, and alert contacts not to send money."
+      },
+      "verified_info": {
+        "te": "అధికారిక సూచన: పోయిన లేదా దొంగిలించబడిన మొబైల్ ఫోన్‌ను బ్లాక్ చేయడానికి https://www.sancharsaathi.gov.in (CEIR) ఉపయోగించండి మరియు ఆర్థిక మోసం జరిగితే 1930 / https://www.cybercrime.gov.in లో ఫిర్యాదు చేయండి.",
+        "en": "Verified safety rule: Use https://www.sancharsaathi.gov.in (CEIR) to report/block a lost or stolen mobile phone, and use 1930 / https://www.cybercrime.gov.in if financial fraud occurred."
+      },
+      "warning_signs": {
+        "te": [
+          "మీ పేరుతో స్నేహితులకు డబ్బు అడుగుతూ మెసేజ్‌లు వెళ్లడం",
+          "మీకు తెలియకుండా లాగిన్ అలర్ట్స్ లేదా OTPలు రావడం",
+          "ఫోన్ సిగ్నల్ అకస్మాత్తుగా పోవడం (SIM స్వాప్ ప్రమాదం)"
+        ],
+        "en": [
+          "Contacts receiving messages from your account asking for urgent money",
+          "Unexpected login alerts or password-reset emails",
+          "Sudden loss of mobile signal (possible SIM swap)"
+        ]
+      },
+      "clarification_questions": [
+        {
+          "id": "at_phone_lost",
+          "question": {
+            "te": "మీ మొబైల్ ఫోన్ పోయిందా లేదా దొంగిలించబడిందా?",
+            "en": "Was your mobile phone lost or stolen?"
+          },
+          "risk_if_yes": "high",
+          "followup_action": {
+            "id": "at-urgent-ceir",
+            "title": {
+              "te": "Sanchar Saathi (CEIR) ద్వారా IMEI బ్లాక్ చేయండి & SIM ఆపేయండి",
+              "en": "Block lost phone IMEI via Sanchar Saathi & contact your telecom operator"
+            },
+            "desc": {
+              "te": "https://www.sancharsaathi.gov.in ద్వారా ఫోన్‌ను ట్రాక్/బ్లాక్ చేయవచ్చు.",
+              "en": "Visit https://www.sancharsaathi.gov.in to block the device IMEI and pause your SIM via your carrier."
+            }
+          }
+        },
+        {
+          "id": "at_financial_risk",
+          "question": {
+            "te": "ఆ హ్యాక్ అయిన ఖాతా లేదా ఫోన్‌లో బ్యాంక్/UPI యాప్‌లు ఉన్నాయా?",
+            "en": "Are banking or UPI apps linked to that compromised email/phone?"
+          },
+          "risk_if_yes": "high",
+          "followup_action": {
+            "id": "at-urgent-bank",
+            "title": {
+              "te": "బ్యాంక్ అధికారిక నంబర్‌కు కాల్ చేసి UPI/కార్డ్ తాత్కాలికంగా బ్లాక్ చేయండి",
+              "en": "Alert your bank officially to temporarily pause UPI/cards"
+            },
+            "desc": {
+              "te": "అనుమతి లేని లావాదేవీ జరిగితే వెంటనే 1930 కు కాల్ చేయండి.",
+              "en": "Monitor statements closely and call 1930 immediately if any unauthorized debit appears."
+            }
+          }
+        }
+      ],
+      "actions": [
+        {
+          "id": "at-1",
+          "title": { "te": "మీ పాస్‌వర్డ్ మార్చి Two-Factor Authentication ఆన్ చేయండి", "en": "Change passwords & turn on 2-step verification" },
+          "desc": {
+            "te": "మొదట మీ ఇమెయిల్, ఆపై బ్యాంక్ మరియు సోషల్ మీడియా పాస్‌వర్డ్‌లను బలమైన కొత్త వాటితో మార్చండి.",
+            "en": "Secure your primary email first, then social media and banking accounts."
+          }
+        },
+        {
+          "id": "at-2",
+          "title": { "te": "మీ స్నేహితులు మరియు కుటుంబ సభ్యులను అప్రమత్తం చేయండి", "en": "Warn your contacts not to send money" },
+          "desc": {
+            "te": "మీ పేరుతో వచ్చే డబ్బు అభ్యర్థనలను నమ్మవద్దని వేరే మార్గం ద్వారా చెప్పండి.",
+            "en": "Inform friends/family via another channel to ignore urgent money messages from the hacked account."
+          }
+        },
+        {
+          "id": "at-3",
+          "title": { "te": "cybercrime.gov.in లో నివేదించండి", "en": "Report via cybercrime.gov.in" },
+          "desc": {
+            "te": "మీ ఖాతా దుర్వినియోగం అయితే అధికారిక పోర్టల్‌లో ఫిర్యాదు నమోదు చేయండి.",
+            "en": "File a complaint on https://www.cybercrime.gov.in if your identity/account is misused."
+          }
+        }
+      ],
+      "official_link_ids": ["sanchar_saathi", "cybercrime_portal", "helpline_1930"]
+    },
+
+    "general": {
+      "id": "general",
+      "urgency": "low",
+      "keywords": [],
+      "category": {
+        "te": "సాధారణ డిజిటల్ భద్రతా పరిశీలన (మరిన్ని వివరాలు అవసరం)",
+        "en": "General Digital Safety Check (Let's Clarify Your Situation)"
+      },
+      "explanation": {
+        "te": "మీరు చెప్పిన సమస్యను AlertMitra అర్థం చేసుకోవడానికి సిద్ధంగా ఉంది! దీన్ని మరింత ఖచ్చితంగా గుర్తించి సరైన అధికారిక లింక్‌లు మరియు చర్యలు చూపించడానికి దయచేసి కింద ఉన్న చిన్న ప్రశ్నలకు సమాధానం ఇవ్వండి (OTP/PIN ఎప్పుడూ రాయవద్దు).",
+        "en": "AlertMitra accepts any digital safety question! To narrow down your exact risk and show the right official links and next steps, please answer the quick Yes/No questions below (never share OTPs or PINs)."
+      },
+      "verified_info": {
+        "te": "సాధారణ అధికారిక భద్రతా సూచన: OTP, UPI PIN, పాస్‌వర్డ్ లేదా CVV ఎప్పుడూ షేర్ చేయవద్దు. ఆర్థిక సైబర్ మోసం అనుమానం ఉంటే 1930 లేదా https://www.cybercrime.gov.in ఉపయోగించండి.",
+        "en": "Verified safety rule: Never share OTP, UPI PIN, passwords, or CVV. For suspected financial cyber fraud in India, contact 1930 or https://www.cybercrime.gov.in."
+      },
+      "warning_signs": {
+        "te": [
+          "\"ఇప్పుడే చేయకపోతే నష్టం\" అంటూ తొందరపాటు లేదా భయం కలిగించడం",
+          "OTP, PIN, పాస్‌వర్డ్ లేదా కార్డ్ వివరాలు అడగడం",
+          "అధికారిక యాప్ కాకుండా తెలియని లింక్ లేదా ఫోన్ నంబర్ ఉపయోగించమని చెప్పడం"
+        ],
+        "en": [
+          "Artificial urgency or threats demanding immediate action",
+          "Requests for secret credentials (OTP, PIN, password, CVV)",
+          "Pushing you away from official apps to unfamiliar links or numbers"
+        ]
+      },
+      "clarification_questions": [
+        {
+          "id": "gn_money_lost",
+          "question": {
+            "te": "ఈ పరిస్థితిలో ఇప్పటికే ఏదైనా డబ్బు కట్ అయిందా లేదా మీరు ఎవరికైనా డబ్బు పంపారా?",
+            "en": "Has any money already been debited or transferred in this situation?"
+          },
+          "risk_if_yes": "high",
+          "followup_action": {
+            "id": "gn-urgent-money",
+            "title": {
+              "te": "వెంటనే 1930 కు కాల్ చేసి cybercrime.gov.in లో ఫిర్యాదు చేయండి",
+              "en": "Call 1930 promptly and file a report at cybercrime.gov.in"
+            },
+            "desc": {
+              "te": "మీ బ్యాంక్ అధికారిక నంబర్‌కు కూడా తెలియజేసి లావాదేవీ రిఫరెన్స్ నంబర్ (UTR) సేవ్ చేసుకోండి.",
+              "en": "Also alert your bank officially and save the transaction reference (UTR) number."
+            }
+          }
+        },
+        {
+          "id": "gn_call_or_sms",
+          "question": {
+            "te": "ఇది అనుమానాస్పద ఫోన్ కాల్, SMS లేదా WhatsApp మెసేజ్ ద్వారా జరిగిందా?",
+            "en": "Did this come via a suspicious phone call, SMS, or WhatsApp message?"
+          },
+          "risk_if_yes": "medium",
+          "followup_action": {
+            "id": "gn-report-chakshu",
+            "title": {
+              "te": "Sanchar Saathi (Chakshu) లో ఆ నంబర్/మెసేజ్ రిపోర్ట్ చేయండి",
+              "en": "Report the caller/message on Sanchar Saathi (Chakshu)"
+            },
+            "desc": {
+              "te": "స్క్రీన్‌షాట్ తీసుకుని https://www.sancharsaathi.gov.in ద్వారా నివేదించండి.",
+              "en": "Keep a screenshot and report suspected fraud communication at https://www.sancharsaathi.gov.in."
+            }
+          }
+        },
+        {
+          "id": "gn_shared_info",
+          "question": {
+            "te": "మీరు ఏదైనా OTP, పాస్‌వర్డ్, లింక్ వివరాలు లేదా యాప్ యాక్సెస్ ఇచ్చారా?",
+            "en": "Did you share any OTP, password, form details, or install an app?"
+          },
+          "risk_if_yes": "high",
+          "followup_action": {
+            "id": "gn-urgent-creds",
+            "title": {
+              "te": "పాస్‌వర్డ్‌లు/PINలు మార్చి బ్యాంక్‌కు అధికారికంగా తెలియజేయండి",
+              "en": "Reset passwords/PINs and secure linked bank accounts"
+            },
+            "desc": {
+              "te": "తెలియని యాప్‌లను అన్‌ఇన్‌స్టాల్ చేసి, అధికారిక బ్యాంక్ యాప్‌లో కార్డ్/UPI తాత్కాలికంగా బ్లాక్ చేయండి.",
+              "en": "Uninstall any unfamiliar apps and temporarily freeze affected cards via official apps."
+            }
+          }
+        }
+      ],
+      "actions": [
+        {
+          "id": "gn-1",
+          "title": { "te": "కాస్త ఆగి ఆలోచించండి (తొందరపడకండి)", "en": "Pause before acting or paying" },
+          "desc": {
+            "te": "మోసగాళ్ళు భయం మరియు తొందరపాటుతో తప్పుడు నిర్ణయాలు తీసుకునేలా చేస్తారు.",
+            "en": "Scammers rely on urgency and panic. Take a moment to verify independently."
+          }
+        },
+        {
+          "id": "gn-2",
+          "title": { "te": "రహస్య వివరాలను ఎప్పుడూ షేర్ చేయవద్దు", "en": "Keep all credentials private" },
+          "desc": {
+            "te": "OTP, UPI PIN, పాస్‌వర్డ్ లేదా CVV ఎవరికీ చెప్పకండి.",
+            "en": "Never disclose OTPs, UPI PINs, passwords, or CVV numbers."
+          }
+        },
+        {
+          "id": "gn-3",
+          "title": { "te": "అధికారిక ఛానెళ్ల ద్వారానే నిర్ధారించుకోండి", "en": "Verify only through official portals/apps" },
+          "desc": {
+            "te": "కింద ఇచ్చిన అధికారిక భారత ప్రభుత్వ పోర్టల్స్ లేదా మీ బ్యాంక్ యాప్‌నే ఉపయోగించండి.",
+            "en": "Use the official portals listed below or your bank's official app directly."
+          }
+        }
+      ],
+      "official_link_ids": ["helpline_1930", "cybercrime_portal", "sanchar_saathi"]
+    }
+  }
+}

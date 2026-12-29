@@ -1,0 +1,62 @@
+{
+  "model_type": "pure_python_tfidf_logreg",
+  "total_clean_unique_rows": 9703,
+  "train_rows": 7763,
+  "test_rows": 1940,
+  "vocab_size": 18000,
+  "source_counts": {
+    "hinglish_cyber_scam": 743,
+    "scam_hum_india": 2134,
+    "phishing_email": 6826
+  },
+  "class_counts": {
+    "safe_or_normal": 4851,
+    "fraud_risk": 4112,
+    "promotional_or_spam": 740
+  },
+  "classes": [
+    "fraud_risk",
+    "promotional_or_spam",
+    "safe_or_normal"
+  ],
+  "accuracy": 0.967,
+  "macro_f1": 0.9655,
+  "classification_report": {
+    "fraud_risk": {
+      "precision": 0.9579,
+      "recall": 0.9684,
+      "f1-score": 0.9631,
+      "support": 822
+    },
+    "promotional_or_spam": {
+      "precision": 0.979,
+      "recall": 0.9459,
+      "f1-score": 0.9622,
+      "support": 148
+    },
+    "safe_or_normal": {
+      "precision": 0.9731,
+      "recall": 0.9691,
+      "f1-score": 0.9711,
+      "support": 970
+    }
+  },
+  "confusion_matrix": [
+    [
+      796,
+      2,
+      24
+    ],
+    [
+      6,
+      140,
+      2
+    ],
+    [
+      29,
+      1,
+      940
+    ]
+  ],
+  "note": "Offline pure-Python L2-normalized TF-IDF + Logistic Regression model trained on 3 cleaned datasets (promotional_or_spam is separated from fraud_risk). Preliminary text signal only \u2014 never definitive proof about a phone number or website."
+}
